@@ -1,0 +1,1 @@
+Name: Alice, Marks: [85, 90, 78, 92], Average: 86.25, Grade: B

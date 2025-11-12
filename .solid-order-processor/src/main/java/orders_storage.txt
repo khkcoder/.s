@@ -1,0 +1,2 @@
+2025-10-30T15:20:36.133561192 | OrderID: ORD-1001 | Type: DIGITAL | FinalPrice: 45.0 | Customer: alice@example.com
+2025-10-30T15:20:36.146652673 | OrderID: ORD-1002 | Type: PHYSICAL | FinalPrice: 209.0 | Customer: bob@example.com
